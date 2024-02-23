@@ -1,4 +1,4 @@
-New action button in that allows for faster creation of XML files. This action shows up wherever new files can be created.
+New action button in 'NewGroup' that allows for faster creation of XML files. This action shows up wherever new files can be created.
 
 - Right click on directories:
 
