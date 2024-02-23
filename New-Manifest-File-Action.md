@@ -11,7 +11,7 @@ The field names correspond to the keys in the manifest file. Leaving the values 
 - Module name: "Module Name"
 - Version: "1.0"
 
-The dialog also provider functionality for custom license fields by choosing 'Other' in the dropdown selection.
+The dialog also provides functionality for custom license fields by choosing 'Other' in the dropdown selection.
 
 ---
 
