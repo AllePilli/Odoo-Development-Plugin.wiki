@@ -1,0 +1,17 @@
+By implementing the MNI the plugin is now aware of **almost<sup>1</sup>** all the models in the project, and can find their classes from the value of their `_name` fields (ex. `'account.account'`). This allows PyCharm to navigate to the declaration of a model (its class definition) from hardcoded string values in the project. While typing out these values PyCharm will also suggest model names<sup>2</sup>. The following is a list of all the places the MNI is used for Code Completion and Find Declaration actions (this list will be expanded when new features are implemented):
+
+1. In `model` attributes of XML tags in Odoo Data Files:
+   
+   ![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/7061719b-f6ae-485b-84d2-e467a0e735bb)
+
+   ![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/b805cff5-9d4a-4624-9a33-428c805813ec)
+
+2. Inside the value(s) of the `_inherit` fields of models
+
+
+---
+
+**<sup>1</sup> At this point in time the MNI can only index -- and therefore can also only find -- models that define their `_name` field's value as a hardcoded string!**
+
+**<sup>2</sup> PyCharm suggests all the possible models in the project regardless of whether the current module depends on the modules in which the suggested models are declared. In the future PyCharm will be made aware of these dependencies in order to only suggest models comming from the `depends` list in the current module's `__manifest__.py` file.**
+
