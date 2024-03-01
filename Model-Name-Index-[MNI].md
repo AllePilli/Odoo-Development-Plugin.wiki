@@ -1,4 +1,8 @@
-By implementing the MNI the plugin is now aware of **almost<sup>1</sup>** all the models in the project, and can find their classes from the value of their `_name` fields (ex. `'account.account'`). This allows PyCharm to navigate to the declaration of a model (its class definition) from hardcoded string values in the project. While typing out these values PyCharm will also suggest model names<sup>2</sup>. The following is a list of all the places the MNI is used for Code Completion and Find Declaration actions (this list will be expanded when new features are implemented):
+By implementing the MNI the plugin is now aware of **almost<sup>1</sup>** all the models in the project, and can find their classes from the value of their `_name` fields (ex. `'account.account'`). This allows PyCharm to navigate to the declaration of a model (its class definition) from hardcoded string values in the project. While typing out these values PyCharm will also suggest model names<sup>2</sup>.
+
+Using the Module Dependency Index (MDI) the plugin is now also aware of the modules in the project and their dependencies. This is used in the above functionalities to only reference the relevant models (in current module and its dependencies) instead of all models in the project. A thing to keep in mind with this is that an unresolved symbol/reference error in the IDE could also mean that the module you're working in or any of its dependencies do not contain a model with this name. Also keep in mind **<sup>1</sup>**.
+
+The following is a list of all the places the MNI is used for Code Completion and Find Declaration actions (this list will be expanded when new features are implemented):
 
 1. In `model` attributes of XML tags in Odoo Data Files:
    
