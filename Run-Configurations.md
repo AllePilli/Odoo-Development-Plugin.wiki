@@ -1,0 +1,9 @@
+Odoo specific run configurations have been created as an ease of life feature. These run configurations are like wrappers around the standard python run configurations but their UI has been customized to fit Odoo development. A simple example can be seen in the picture below (this is not final, new fields will be added in the future and some UI components will even change):
+
+![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/920cdc1e-22e1-48ec-8108-d3dd6a25efda)
+
+**Tip:** some fields like the 'odoo-bin path' and addons paths do not change often. To account for this you could add default values for these fields in the configuration template:
+
+![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/69bdb97a-12a7-4c90-a168-f91f6de44712)
+
+Choose the Odoo run configuration template and choose/fill in the default field values. The next time you create an Odoo run configuration these default values will have already been filled in.
