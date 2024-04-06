@@ -12,6 +12,9 @@ The following is a list of all the places the MNI is used for Code Completion an
 
 2. Inside the value(s) of the `_inherit` fields of models
 
+3. Models searchable from everywhere via the [Search Everywhere Dialog](https://www.jetbrains.com/help/idea/searching-everywhere.html#search_all) which shows the model's name and module it belongs to
+
+    ![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/87e5020f-e246-4d41-9fa4-be4750341f7b)
 
 ---
 
