@@ -16,6 +16,10 @@ The following is a list of all the places the MNI is used for Code Completion an
 
     ![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/87e5020f-e246-4d41-9fa4-be4750341f7b)
 
+4. From literal strings in the `getitem` of an instance of `odoo.api.Environment`
+
+    ![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/a5950ff4-77b3-4116-a87c-33c985eb7a55)
+
 ---
 
 **<sup>1</sup> At this point in time the MNI can only index -- and therefore can also only find -- models that define their `_name` field's value as a hardcoded string!**
