@@ -16,9 +16,11 @@ The following is a list of all the places the MNI is used for Code Completion an
 
     ![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/87e5020f-e246-4d41-9fa4-be4750341f7b)
 
-4. From literal strings in the `getitem` of an instance of `odoo.api.Environment`
+4. From literal strings in the brackets of `self.env[...]`:
 
     ![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/a5950ff4-77b3-4116-a87c-33c985eb7a55)
+
+5. From literal strings in the comodel parameter of relational fields (! for performance reasons we check if the callee is in `{"Many2one", "One2many", "Many2many"}` instead of doing a semantic check that contains type checking)
 
 ---
 
