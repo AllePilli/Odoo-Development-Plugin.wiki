@@ -10,8 +10,12 @@ Choose the Odoo run configuration template and choose/fill in the default field 
 
 # Global Run Type Chooser
 
-The run type chooser is available in the main toolbar next to the run configuration chooser. This component provider a shortcut to change the run type of the current selected run configuration. The run type chooser will only be available when the current run configuration is an Odoo run configuration. The reasoning behind this component is the fact that while developing in the Odoo framework you frequently have to switch between the 'init' and 'update' run types, while the rest of the runconfiguration stays the same. The run type chooser makes this workflow more efficient by providing a shortcut to change the run type.
+The run type chooser is available in the main toolbar next to the run configuration chooser. This component provides a shortcut to change the run type of the current selected run configuration. The run type chooser will only be available when the current run configuration is an Odoo run configuration. The reasoning behind this component is the fact that while developing in the Odoo framework you frequently have to switch between the 'init' and 'update' run types, while the rest of the runconfiguration stays the same. The run type chooser makes this workflow more efficient by providing a shortcut to change the run type.
 
 ![image](https://github.com/AllePilli/Odoo-Development-Plugin/assets/32682828/6ab115f9-7ebb-43b5-9105-81b406e788bc)
+
+# Drop DB Button
+
+Like the run type chooser this button is available in the main toolbar. This button tries to drop the database of the currently selected run configuration.
 
 
